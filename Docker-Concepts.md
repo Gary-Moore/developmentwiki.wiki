@@ -8,5 +8,17 @@ The **Raft Consensus Algorithm** is used by the manager nodes to manage the glob
 Services require swarm mode to be activated. 
 
 https://docs.docker.com/engine/swarm/
+
 https://docs.docker.com/engine/swarm/key-concepts/
+
 https://docs.docker.com/engine/swarm/raft/
+
+### Task
+A task is the atomic unit of scheduling within a swarm. A task carries a Docker container and the commands to run inside the container. Manager nodes assign tasks to worker nodes according to the number of replicas set in the service scale.
+
+https://docs.docker.com/glossary/?term=task
+
+## Docker Services
+A service is the definition of how you want to run your application containers in a swarm. At the most basic level a service defines which container image to run in the swarm and which commands to run in the container. For orchestration purposes, the service defines the “desired state”, meaning how many containers to run as tasks and constraints for deploying the containers.
+
+https://docs.docker.com/glossary/?term=service
