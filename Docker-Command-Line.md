@@ -18,3 +18,45 @@ docker pull <image>
 ```
 
 https://docs.docker.com/engine/reference/commandline/pull/
+
+### List Images
+
+```
+docker images
+docker images -a //show all
+```
+https://docs.docker.com/engine/reference/commandline/images/
+
+### Remove image
+Remove one or more images
+```
+docker rmi <image>
+```
+https://docs.docker.com/engine/reference/commandline/rmi/
+
+### List containers
+List running containers
+```
+docker ps
+```
+list all including stopped containers
+```
+docker ps -a
+```
+https://docs.docker.com/engine/reference/commandline/ps/
+
+### Stop running container
+```
+docker stop <container>
+```
+https://docs.docker.com/engine/reference/commandline/stop/
+
+### Remove container
+```
+docker rm <container>
+```
+Stop and force remove container
+```
+docker rm <container> -f
+```
+https://docs.docker.com/engine/reference/commandline/rm/
