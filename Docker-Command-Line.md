@@ -1,4 +1,3 @@
-# Docker Command Line
 
 A quick cheatsheet of common Docker commands
 https://docs.docker.com/engine/reference/commandline/cli/
