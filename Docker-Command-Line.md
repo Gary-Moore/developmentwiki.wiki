@@ -11,3 +11,10 @@ docker run -name <name> <image>
 ```
 https://docs.docker.com/engine/reference/commandline/run/
 
+### Pull image
+Pull an image or a repository from a registry
+```
+docker pull <image>
+```
+
+https://docs.docker.com/engine/reference/commandline/pull/
