@@ -15,6 +15,14 @@ Once the client and server have agreed to use TLS, they negotiate a stateful con
 
 SSL was it's predecessor and is now deprecated.
 
+### Strict Transport Security
+
+[Http Strict Transport Security](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) is a web security policy mechanism that helps to protect websites against protocol downgrade attacks and cookie hijacking. It allows web servers to declare that web browsers  should interact with it using only secure HTTPS connections,and never via the insecure HTTP protocol.
+
+The HSTS Policy is communicated by the server to the user agent via an HTTPS response header field named "Strict-Transport-Security".HSTS Policy specifies a period of time during which the user agent should only access the server in a secure fashion.As the HSTS HTTP Header is only recognized when sent over an HTTPS connection, websites can still allow users to interact with the website using HTTP, to allow compatibility with non-HTTPS user agents.
+
+[Check HSTS eligibility of a domain](https://hstspreload.org/)
+
 ### Create a self-signed certificate for testing
 
 #### Powershell command to create new certficate
