@@ -31,7 +31,7 @@ https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security
 
 #### Export Certificate to a pfx file
 ```
-Get-ChildItem -Path cert:\localMachine\my\5F98EBBFE735CDDAE00E33E0FD69050EF9220254 | Export-PfxCertificate -FilePath C:\mypfx.pfx -Password $pwd
+Export-PfxCertificate -FilePath C:\Cert\cert.pfx -Password $pwd -Cert cert:\localMachine\my\7D0BEC65172C0CBB7BE6E0440BD7FEE303D610EE
 ```
 
 https://docs.microsoft.com/en-us/powershell/module/pkiclient/export-pfxcertificate?view=win10-ps 
