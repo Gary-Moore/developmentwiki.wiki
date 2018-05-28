@@ -25,7 +25,7 @@ https://docs.microsoft.com/en-us/powershell/module/pkiclient/new-selfsignedcerti
 
 #### Convert the thumbprint into a secure string
 ```
-$pwd = ConvertTo-SecureString -String "7D0BEC65172C0CBB7BE6E0440BD7FEE303D610EE" -AsPlainText -Force
+$pwd = ConvertTo-SecureString -String "XXXXXXXXXXX" -AsPlainText -Force
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/convertto-securestring?view=powershell-6
 
