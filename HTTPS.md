@@ -29,3 +29,9 @@ $pwd = ConvertTo-SecureString -String "XXXXXXXXXXX" -AsPlainText -Force
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/convertto-securestring?view=powershell-6
 
+#### Export Certificate to a pfx file
+```
+Get-ChildItem -Path cert:\localMachine\my\5F98EBBFE735CDDAE00E33E0FD69050EF9220254 | Export-PfxCertificate -FilePath C:\mypfx.pfx -Password $pwd
+```
+
+https://docs.microsoft.com/en-us/powershell/module/pkiclient/export-pfxcertificate?view=win10-ps 
