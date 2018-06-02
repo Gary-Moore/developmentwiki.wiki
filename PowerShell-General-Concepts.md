@@ -49,6 +49,15 @@ Get-Service | Where-Object {$_.Status -eq "Stopped"}
 Get-Service | where Status -eq "Stopped"
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Core/Where-Object?view=powershell-5.1
+
+## Formatting
+
+#### Format-list
+The Format-List cmdlet formats the output of a command as a list of properties in which each property is displayed on a separate line. You can use Format-List to format and display all or selected properties of an object as a list (format-list *).
+```
+Get-Service | Format-List
+```
+
 ## Help
 #### *Get-Help* cmdlet (Alias - *help*)
 Use the cmdlet to get help on a particular command:
