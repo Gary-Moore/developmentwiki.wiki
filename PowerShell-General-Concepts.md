@@ -35,6 +35,13 @@ Get-Command -Module Microsoft.PowerShell.Security, PSScheduledJob
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command?view=powershell-6
 
+## Properties and Methods
+To specify the object, use the InputObject parameter or pipe an object to Get-Member. To get information about static members, the members of the class, not of the instance, use the Static parameter. To get only certain types of members, such as NoteProperties, use the MemberType parameter.
+```
+Get-Service | Get-Member
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Utility/Get-Member?view=powershell-5.1
+
 ## Help
 #### *Get-Help* cmdlet (Alias - *help*)
 Use the cmdlet to get help on a particular command:
