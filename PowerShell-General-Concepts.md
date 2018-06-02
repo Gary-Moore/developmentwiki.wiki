@@ -34,4 +34,8 @@ Return examples
 ```
 Get-Help <command> -examples
 ```
+Online help instead of via console
+```
+Get-Help <command> -online
+```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
