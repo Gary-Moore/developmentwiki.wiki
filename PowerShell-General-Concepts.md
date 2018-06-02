@@ -1,0 +1,18 @@
+## Verbs
+
+Windows PowerShell recommends that cmdlet and function names have the Verb-Noun format and include an approved verb. This practice makes command names more consistent and predictable, and easier to use, especially for users who do not speak English as a first language.
+
+Commands that use unapproved verbs run in Windows PowerShell. However, when you import a module that includes a command with an unapproved verb in its name, the Import-Module command displays a warning message.
+
+#### Get All Verbs
+```
+Get-Verb
+```
+
+#### Get Verb by Name
+```
+Get-Verb -verb *s
+```
+https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/functions/get-verb?view=powershell-5.1
+
+https://msdn.microsoft.com/en-us/library/ms714428(v=vs.85).aspx
