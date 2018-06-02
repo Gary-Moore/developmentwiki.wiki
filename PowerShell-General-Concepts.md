@@ -16,3 +16,14 @@ Get-Verb -verb *s
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/functions/get-verb?view=powershell-5.1
 
 https://msdn.microsoft.com/en-us/library/ms714428(v=vs.85).aspx
+
+## Help
+Use the cmdlet to get help on a particular command:
+```
+Get-Help <command>
+```
+Get help for a topic via search term:
+```
+Get-Help *<term>*
+```
+https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
