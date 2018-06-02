@@ -17,6 +17,20 @@ https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/fun
 
 https://msdn.microsoft.com/en-us/library/ms714428(v=vs.85).aspx
 
+## Commands
+The Get-Command cmdlet gets all commands that are installed on the computer, including cmdlets, aliases, functions, filters, scripts, and applications. Get-Command gets the commands from Windows PowerShell modules and snap-ins and commands that were imported from other sessions. To get only commands that have been imported into the current session, use the ListImported parameter.
+
+```
+Get-Command <name
+Get-Command -verb <verb>
+Get-Command <name>
+```
+Get Commands in current session
+```
+Get-Command -ListImported
+```
+https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command?view=powershell-6
+
 ## Help
 #### *Get-Help* cmdlet (Alias - *help*)
 Use the cmdlet to get help on a particular command:
