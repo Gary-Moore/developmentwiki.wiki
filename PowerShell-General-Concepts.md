@@ -48,4 +48,8 @@ About Files
 Get-Help *about*
 help about_aliases
 ```
+#### Updating Help
+```
+Update-Help
+```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
