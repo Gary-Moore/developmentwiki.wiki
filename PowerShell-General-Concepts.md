@@ -63,6 +63,12 @@ Get-Process | Format-List -Property name, basepriority, priorityclass
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Utility/Format-List?view=powershell-5.1
 
+### Out-GridView 
+```
+Get-Process | Out-GridView
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Utility/Out-GridView?view=powershell-5.1
+
 ## Help
 #### *Get-Help* cmdlet (Alias - *help*)
 Use the cmdlet to get help on a particular command:
