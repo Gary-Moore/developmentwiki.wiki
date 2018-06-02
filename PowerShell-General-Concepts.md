@@ -25,9 +25,13 @@ Get-Command <name
 Get-Command -verb <verb>
 Get-Command <name>
 ```
-Get Commands in current session
+#### Get Commands in current session
 ```
 Get-Command -ListImported
+```
+#### Get Commands in a Module
+```
+Get-Command -Module Microsoft.PowerShell.Security, PSScheduledJob
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command?view=powershell-6
 
