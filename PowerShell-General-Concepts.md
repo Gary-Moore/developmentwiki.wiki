@@ -41,7 +41,14 @@ To specify the object, use the InputObject parameter or pipe an object to Get-Me
 Get-Service | Get-Member
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Utility/Get-Member?view=powershell-5.1
+#### Where-object
 
+The Where-Object cmdlet selects objects that have particular property values from the collection of objects that are passed to it. For example, you can use the Where-Object cmdlet to select files that were created after a certain date, events with a particular ID, or computers that use a particular version of Windows.
+```
+Get-Service | Where-Object {$_.Status -eq "Stopped"}
+Get-Service | where Status -eq "Stopped"
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Core/Where-Object?view=powershell-5.1
 ## Help
 #### *Get-Help* cmdlet (Alias - *help*)
 Use the cmdlet to get help on a particular command:
