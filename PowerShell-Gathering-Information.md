@@ -1,3 +1,38 @@
+## Common Information Model - CIM
+The Common Information Model (CIM) is an extensible, object-oriented data model that contains information about different parts of an enterprise. The CIM is a cross-platform standard maintained by the Distributed Management Task Force (DMTF). Through WMI, a developer can use the CIM to create classes that represent hard disk drives, applications, network routers etc.
+https://msdn.microsoft.com/en-us/library/aa389234(v=vs.85).aspx
+
+### Get-CimInstance
+The Get-CimInstance cmdlet gets the CIM instances of a class from a CIM server. You can specify either the class name or a query for this cmdlet.
+
+This cmdlet returns one or more CIM instance objects representing a snapshot of the CIM instances present on the CIM server.
+#### Get Cim Instance of the Win32_PhyicalMemory class
+```
+Get-CimInstance -ClassName Win32_PhysicalMemory
+```
+### Get-CimClass
+The Get-CimClass cmdlet retrieves a list of CIM classes in a specific namespace. If there is no class name supplied, then the cmdlet returns all the classes in the namespace. 
+
+Unlike a CIM instance, CIM classes do not contain the CIM session or computer name from which they are retrieved.
+
+```
+GetCimClass
+Get-CimClass -ClassName *disk*
+```
+#### Get Logical Disk Info
+```
+Get-CimInstance -ClassName CIM_LogicalDisk
+```
+or
+```
+Get-WmiObject -Class win32_LogicalDisk
+```
+#### Get BIOS info
+```
+Get-CimInstance Win32_BIOS
+Get-CimInstance Win32_BIOS | select Name, Version
+```
+
 ## Get-Counter
 The Get-Counter cmdlet gets live, real-time performance counter data directly from the performance monitoring instrumentation in the Windows family of operating systems. You can use it to get performance data from the local or remote computers at the sample interval that you specify.
 
