@@ -38,4 +38,8 @@ Online help instead of via console
 ```
 Get-Help <command> -online
 ```
+Full description including examples
+```
+Get-Help <command> -full
+```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
