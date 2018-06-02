@@ -49,6 +49,7 @@ Get-Help *about*
 help about_aliases
 ```
 #### Updating Help
+Run as administrator
 ```
 Update-Help
 ```
