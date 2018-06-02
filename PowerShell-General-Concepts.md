@@ -78,4 +78,8 @@ Get History of current PowerShell Session
 ```
 Get-History
 ```
+Run commands from the session history
+```
+Invoke-History -Id <id>
+```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Core/Get-History?view=powershell-5.1
