@@ -83,3 +83,11 @@ Run commands from the session history
 Invoke-History -Id <id>
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Core/Get-History?view=powershell-5.1
+
+### Transcript
+Creates a record of all or part of a Windows PowerShell session to a text file.
+```
+Start-Transcript -Path "C:\transcripts\transcript0.txt" -NoClobber
+Stop-Transcript
+```
+https://docs.microsoft.com/en-gb/powershell/module/microsoft.powershell.host/start-transcript?view=powershell-5.1
