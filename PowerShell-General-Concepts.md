@@ -46,5 +46,6 @@ Get-Help <command> -full
 About Files
 ```
 Get-Help *about*
+help about_aliases
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
