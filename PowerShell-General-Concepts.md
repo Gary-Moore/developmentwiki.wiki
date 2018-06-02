@@ -18,6 +18,7 @@ https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/fun
 https://msdn.microsoft.com/en-us/library/ms714428(v=vs.85).aspx
 
 ## Help
+#### *Get-Help* cmdlet (Alias - *help*)
 Use the cmdlet to get help on a particular command:
 ```
 Get-Help <command>
