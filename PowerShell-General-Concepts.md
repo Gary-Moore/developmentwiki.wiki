@@ -43,4 +43,8 @@ Full description including examples
 ```
 Get-Help <command> -full
 ```
+About Files
+```
+Get-Help *about*
+```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
