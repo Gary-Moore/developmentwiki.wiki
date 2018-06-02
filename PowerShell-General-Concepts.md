@@ -26,4 +26,12 @@ Get help for a topic via search term:
 ```
 Get-Help *<term>*
 ```
+Display one page at a time
+```
+Get-Help <command> | more
+```
+Return examples
+```
+Get-Help <command> -examples
+```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
