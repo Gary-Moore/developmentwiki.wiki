@@ -72,3 +72,10 @@ Run as administrator
 Update-Help
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help?view=powershell-6
+
+## History
+Get History of current PowerShell Session
+```
+Get-History
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Core/Get-History?view=powershell-5.1
