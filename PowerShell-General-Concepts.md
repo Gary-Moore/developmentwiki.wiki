@@ -57,6 +57,11 @@ The Format-List cmdlet formats the output of a command as a list of properties i
 ```
 Get-Service | Format-List
 ```
+#### Format by properties
+```
+Get-Process | Format-List -Property name, basepriority, priorityclass
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Utility/Format-List?view=powershell-5.1
 
 ## Help
 #### *Get-Help* cmdlet (Alias - *help*)
