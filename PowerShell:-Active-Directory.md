@@ -22,3 +22,16 @@ Get-ADGroup -Filter {Name -like "*mktg"}
 Get-ADGroup -Filter 'GroupCategory -eq "Security" -and GroupScope -ne "DomainLocal"'
 ```
 https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps
+
+### Get-ADGroupMember
+The Get-ADGroupMember cmdlet gets the members of an Active Directory group. Members can be users, groups, and computers.
+
+The Identity parameter specifies the Active Directory group to access. You can identify a group by its distinguished name, GUID, security identifier, or Security Account Manager (SAM) account name. You can also specify the group by passing a group object through the pipeline. For example, you can use the Get-ADGroup cmdlet to get a group object and then pass the object through the pipeline to the Get-ADGroupMember cmdlet.
+
+```
+Get-ADGroupMember -Identity Administrators
+
+Get-ADGroupMember -Identity Administrators
+```
+
+https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroupmember?view=win10-ps
