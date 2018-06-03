@@ -57,3 +57,21 @@ get-counter "\memory\% Committed Bytes In Use"
 ```
 
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Diagnostics/Get-Counter?view=powershell-5.1
+
+## Event Log
+The Get-EventLog cmdlet gets events and event logs on the local and remote computers.
+
+You can use the parameters of this cmdlet to search for events by using their property values. This cmdlet gets only the events that match the specified property values.
+
+The cmdlets that contain the EventLog noun work only on classic event logs. To get events from logs that use the Windows Event Log technology in Windows Vista and later versions of Windows, use Get-WinEvent.
+
+#### List Event Logs
+```
+Get-EventLog -List
+```
+#### Get the five most recent entries from the Application Log
+```
+Get-EventLog -Newest 5 -LogName "Application"
+```
+
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Get-EventLog?view=powershell-5.1
