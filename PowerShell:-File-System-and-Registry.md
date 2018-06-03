@@ -103,3 +103,13 @@ You cannot use Rename-Item to move an item, such as by specifying a path togethe
 Rename-Item -Path "c:\logfiles\daily_file.txt" -NewName "monday_file.txt"
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Rename-Item?view=powershell-5.1
+
+## icacls
+Displays or modifies discretionary access control lists (DACLs) on specified files, and applies stored DACLs to files in specified directories.
+
+```
+icacls <FileName> [/grant[:r] <Sid>:<Perm>[...]] [/deny <Sid>:<Perm>[...]] [/remove[:g|:d]] <Sid>[...]] [/t] [/c] [/l] [/q] [/setintegritylevel <Level>:<Policy>[...]]
+icacls <Directory> [/substitute <SidOld> <SidNew> [...]] [/restore <ACLfile> [/c] [/l] [/q]]
+```
+
+https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/icacls
