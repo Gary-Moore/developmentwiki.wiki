@@ -35,3 +35,12 @@ Get-ADGroupMember -Identity Administrators
 ```
 
 https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroupmember?view=win10-ps
+
+### Search-ADAccount
+The Search-ADAccount cmdlet retrieves one or more user, computer, or service accounts that meet the criteria specified by the parameters. Search criteria include account and password status. For example, you can search for all accounts that have expired by specifying the AccountExpired parameter. Similarly, you can search for all accounts with an expired password by specifying the PasswordExpired parameter. You can limit the search to user accounts by specifying the UsersOnly parameter. Similarly, when you specify the ComputersOnly parameter, the cmdlet only retrieves computer accounts.
+
+```
+Search-ADAccount -AccountDisabled | FT Name,ObjectClass -A
+```
+
+https://docs.microsoft.com/en-gb/powershell/module/addsadministration/Search-ADAccount?view=win10-ps
