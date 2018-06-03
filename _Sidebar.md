@@ -3,6 +3,7 @@
 # Operations
 ## PowerShell
 [Concepts](https://github.com/Gary-Moore/developmentwiki/wiki/PowerShell-General-Concepts)
+
 [Gathering Info](https://github.com/Gary-Moore/developmentwiki/wiki/PowerShell:-Gathering-Information)
 
 ## Security
