@@ -36,3 +36,9 @@ This command sets the current location to the root of the Env: drive. It uses th
 Set-Location -Path "Env:" -PassThru
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Set-Location?view=powershell-5.1
+
+### Set-ItemProperty
+The Set-ItemProperty cmdlet changes the value of the property of the specified item. You can use the cmdlet to establish or change the properties of items. For example, you can use Set-ItemProperty to set the value of the IsReadOnly property of a file object to $True.
+
+You also use Set-ItemProperty to create and change registry values and data. For example, you can add a new registry entry to a key and establish or change its value.
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Set-ItemProperty?view=powershell-5.1
