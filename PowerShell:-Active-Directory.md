@@ -15,5 +15,8 @@ The Identity parameter specifies the Active Directory group to get. You can iden
 ```
 Get-ADGroup -Identity Administrators
 ```
-
+#### Get a group and filter the results
+```
+Get-ADGroup -Filter 'GroupCategory -eq "Security" -and GroupScope -ne "DomainLocal"'
+```
 https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps
