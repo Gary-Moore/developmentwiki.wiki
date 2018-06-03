@@ -15,3 +15,16 @@ the provider data.
 
 ### Get-PSProvider
 The Get-PSProvider cmdlet gets the Windows PowerShell providers in the current session. You can get a particular drive or all drives in the session. Windows PowerShell providers let you access a variety of data stores as though they were file system drives.
+
+```
+Get-PSProvider
+```
+https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-psprovider?view=powershell-5.1
+
+### Set-Location
+The Set-Location cmdlet sets the working location to a specified location. That location could be a directory, a sub-directory, a registry location, or any provider path.
+```
+Set-Location -Path "HKLM:"
+PS HKLM:\>
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Set-Location?view=powershell-5.1
