@@ -51,3 +51,25 @@ Set-ItemProperty -Path "c:\GroupFiles\final.doc" -Name IsReadOnly -Value $True
 Set-ItemProperty -Path "HKLM:\Software\ContosoCompany" -Name "NoOfEmployees" -Value 823
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Set-ItemProperty?view=powershell-5.1
+
+## File System
+
+### Get-ChildItem
+In a file system drive, the Get-ChildItem cmdlet gets the directories, subdirectories, and files. In a file system directory, it gets subdirectories and files.
+
+By default, Get-ChildItem gets non-hidden items, but you can use the Directory, File, Hidden, ReadOnly, and System parameters to get only items with these attributes. To create a complex attribute search, use the Attributes parameter.
+
+#### Get the files and subdirectories in the current directory
+```
+Get-ChildItem
+```
+#### Get system files in the current directory and its subdirectories
+``` 
+Get-Childitem -System -File -Recurse
+```
+#### Get .png files in specified directory
+```
+Get-ChildItem -path C:\Path -Recurse -Include *.png
+```
+
+https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/providers/filesystem-provider/get-childitem-for-filesystem?view=powershell-6
