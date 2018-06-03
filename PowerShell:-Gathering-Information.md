@@ -103,3 +103,18 @@ Get-NetIPConfiguration
 Get-NetIPConfiguration -All
 ```
 https://docs.microsoft.com/en-us/powershell/module/nettcpip/get-netipconfiguration?view=win10-ps
+
+### Get-DNSClient
+The Get-DnsClient cmdlet gets configuration details specific to the different network interfaces on a specified computer.
+```
+Get-DnsClient
+```
+https://docs.microsoft.com/en-gb/powershell/module/dnsclient/Get-DnsClient?view=win10-ps
+
+### Get-DnsClientServerAddress
+The Get-DnsClientServerAddress cmdlet gets one or more DNS server IP addresses associated with the interfaces on the computer.
+```
+Get-DnsClientServerAddress
+Get-DnsClientServerAddress -InterfaceAlias "Wired Ethernet Connection"
+```
+https://docs.microsoft.com/en-gb/powershell/module/dnsclient/get-dnsclientserveraddress?view=win10-ps
