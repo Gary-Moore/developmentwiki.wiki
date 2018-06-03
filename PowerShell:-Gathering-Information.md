@@ -118,3 +118,10 @@ Get-DnsClientServerAddress
 Get-DnsClientServerAddress -InterfaceAlias "Wired Ethernet Connection"
 ```
 https://docs.microsoft.com/en-gb/powershell/module/dnsclient/get-dnsclientserveraddress?view=win10-ps
+
+### Get-DnsClientCache
+The Get-DnsClientCache cmdlet retrieves the contents of the local DNS client cache.
+```
+Get-DnsClientCache
+```
+https://docs.microsoft.com/en-gb/powershell/module/dnsclient/get-dnsclientcache?view=win10-ps
