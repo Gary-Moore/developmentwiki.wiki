@@ -141,3 +141,12 @@ https://docs.microsoft.com/en-gb/powershell/module/smbshare/Get-SmbMapping?view=
 New-SmbMapping -LocalPath 'X:' -RemotePath '\\Contoso-SO\VMFiles'
 ```
 https://docs.microsoft.com/en-gb/powershell/module/smbshare/New-SmbMapping?view=win10-ps
+
+
+### Test-NetConnection
+The Test-NetConnection cmdlet displays diagnostic information for a connection. It supports ping test, TCP test, route tracing, and route selection diagnostics. Depending on the input parameters, the output can include the DNS lookup results, a list of IP interfaces, IPsec rules, route/source address selection results, and/or confirmation of connection establishment.
+```
+Test-NetConnection
+Test-NetConnection -Port 80 -InformationLevel "Detailed"
+``` 
+https://docs.microsoft.com/en-gb/powershell/module/nettcpip/Test-NetConnection?view=win10-ps
