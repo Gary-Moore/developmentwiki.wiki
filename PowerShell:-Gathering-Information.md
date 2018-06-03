@@ -125,3 +125,19 @@ The Get-DnsClientCache cmdlet retrieves the contents of the local DNS client cac
 Get-DnsClientCache
 ```
 https://docs.microsoft.com/en-gb/powershell/module/dnsclient/get-dnsclientcache?view=win10-ps
+
+## Mapping Network Drives
+
+### Get-SmbMapping
+The Get-SmbMapping cmdlet retrieves the Server Message Block (SMB) client directory mappings created for a server. This can be a mapping from a local drive letter to a remote shared folder, or it can be a mapping without a local path.
+
+```
+Get-SmbMapping
+```
+https://docs.microsoft.com/en-gb/powershell/module/smbshare/Get-SmbMapping?view=win10-ps
+
+### Set-SmbMapping
+```
+New-SmbMapping -LocalPath 'X:' -RemotePath '\\Contoso-SO\VMFiles'
+```
+https://docs.microsoft.com/en-gb/powershell/module/smbshare/New-SmbMapping?view=win10-ps
