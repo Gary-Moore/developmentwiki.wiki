@@ -1,0 +1,17 @@
+## Providers
+Windows PowerShell providers are Microsoft .NET Framework-based programs
+that make the data in a specialized data store available in Windows
+PowerShell so that you can view and manage it.
+
+The data that a provider exposes appears in a drive, and you access the
+data in a path like you would on a hard disk drive. You can use any of the
+built-in cmdlets that the provider supports to manage the data in the
+provider drive. And, you can use custom cmdlets that are designed
+especially for the data.
+
+The providers can also add dynamic parameters to the built-in cmdlets.
+These are parameters that are available only when you use the cmdlet with
+the provider data.
+
+### Get-PSProvider
+The Get-PSProvider cmdlet gets the Windows PowerShell providers in the current session. You can get a particular drive or all drives in the session. Windows PowerShell providers let you access a variety of data stores as though they were file system drives.
