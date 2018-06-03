@@ -155,4 +155,8 @@ Test-NetConnection -Port 80 -InformationLevel "Detailed"
 ```
 Test-NetConnection -ComputerName "www.contoso.com" -InformationLevel "Detailed"
 ```
+#### Perform route diagnostics to connect to a remote host
+```
+Test-NetConnection -ComputerName www.contoso.com -DiagnoseRouting -InformationLevel Detailed
+```
 https://docs.microsoft.com/en-gb/powershell/module/nettcpip/Test-NetConnection?view=win10-ps
