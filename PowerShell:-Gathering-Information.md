@@ -73,5 +73,8 @@ Get-EventLog -List
 ```
 Get-EventLog -Newest 5 -LogName "Application"
 ```
-
+#### Get the last 3 times the Server was Rebooted
+```
+Get-EventLog -Newest 1000 -LogName system | where eventid -eq '1074' | format-table machinename, username, timegenerated -autosize
+```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Get-EventLog?view=powershell-5.1
