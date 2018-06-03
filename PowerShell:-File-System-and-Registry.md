@@ -23,8 +23,16 @@ https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.manageme
 
 ### Set-Location
 The Set-Location cmdlet sets the working location to a specified location. That location could be a directory, a sub-directory, a registry location, or any provider path.
+
+#### Set location to Registry HKLM (Local Machine)
 ```
 Set-Location -Path "HKLM:"
 PS HKLM:\>
+```
+#### Set location to Environment Provider
+
+This command sets the current location to the root of the Env: drive. It uses the PassThru parameter to direct Windows PowerShell to return a PathInfo object that represents the Env: location.
+```
+Set-Location -Path "Env:" -PassThru
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Set-Location?view=powershell-5.1
