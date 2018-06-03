@@ -154,6 +154,7 @@ Test-NetConnection -Port 80 -InformationLevel "Detailed"
 #### Test a connection to a remote host
 ```
 Test-NetConnection -ComputerName "www.contoso.com" -InformationLevel "Detailed"
+Test-NetConnection -CommonTCPPort HTTP -ComputerName "www.contoso.com" -InformationLevel "Detailed"
 ```
 #### Perform route diagnostics to connect to a remote host
 ```
