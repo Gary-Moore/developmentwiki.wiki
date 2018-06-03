@@ -44,3 +44,14 @@ Search-ADAccount -AccountDisabled | FT Name,ObjectClass -A
 ```
 
 https://docs.microsoft.com/en-gb/powershell/module/addsadministration/Search-ADAccount?view=win10-ps
+
+### Get-ADComputer
+
+The Get-ADComputer cmdlet gets a computer or performs a search to retrieve multiple computers.
+
+The Identity parameter specifies the Active Directory computer to retrieve. You can identify a computer by its distinguished name, GUID, security identifier (SID) or Security Accounts Manager (SAM) account name. You can also set the parameter to a computer object variable, such as $<localComputerobject> or pass a computer object through the pipeline to the Identity parameter.
+```
+Get-ADComputer -Identity "User01-SRV1" -Properties *
+```
+
+https://docs.microsoft.com/en-gb/powershell/module/addsadministration/Get-ADComputer?view=win10-ps
