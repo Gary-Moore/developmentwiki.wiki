@@ -41,4 +41,13 @@ https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Manageme
 The Set-ItemProperty cmdlet changes the value of the property of the specified item. You can use the cmdlet to establish or change the properties of items. For example, you can use Set-ItemProperty to set the value of the IsReadOnly property of a file object to $True.
 
 You also use Set-ItemProperty to create and change registry values and data. For example, you can add a new registry entry to a key and establish or change its value.
+
+#### Set a property of a file
+```
+Set-ItemProperty -Path "c:\GroupFiles\final.doc" -Name IsReadOnly -Value $True
+```
+#### Create a registry entry and value
+```
+Set-ItemProperty -Path "HKLM:\Software\ContosoCompany" -Name "NoOfEmployees" -Value 823
+```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Set-ItemProperty?view=powershell-5.1
