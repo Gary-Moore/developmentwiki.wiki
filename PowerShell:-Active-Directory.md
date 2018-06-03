@@ -17,6 +17,8 @@ Get-ADGroup -Identity Administrators
 ```
 #### Get a group and filter the results
 ```
+Get-ADGroup -Filter {Name -like "*mktg"}
+
 Get-ADGroup -Filter 'GroupCategory -eq "Security" -and GroupScope -ne "DomainLocal"'
 ```
 https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps
