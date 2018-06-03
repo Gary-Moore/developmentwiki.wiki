@@ -6,6 +6,8 @@
 
 [Gathering Info](https://github.com/Gary-Moore/developmentwiki/wiki/PowerShell:-Gathering-Information)
 
+[File System and Registry](https://github.com/Gary-Moore/developmentwiki/wiki/PowerShell:-File-System-and-Registry)
+
 ## Security
 [HTTPS](https://github.com/Gary-Moore/developmentwiki/wiki/HTTPS)
 
