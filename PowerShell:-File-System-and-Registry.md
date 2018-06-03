@@ -93,3 +93,13 @@ The Move-Item cmdlet moves an item, including its properties, contents, and chil
 Move-Item -Path C:\test.txt -Destination E:\Temp\tst.txt
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Move-Item?view=powershell-5.1
+
+### Rename-Item
+The Rename-Item cmdlet changes the name of a specified item. This cmdlet does not affect the content of the item being renamed.
+
+You cannot use Rename-Item to move an item, such as by specifying a path together with the new name. To move and rename an item, use the Move-Item cmdlet.
+
+```
+Rename-Item -Path "c:\logfiles\daily_file.txt" -NewName "monday_file.txt"
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Rename-Item?view=powershell-5.1
