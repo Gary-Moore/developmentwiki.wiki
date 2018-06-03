@@ -1,0 +1,19 @@
+### Get-ADUser
+The Get-ADUser cmdlet gets a specified user object or performs a search to get multiple user objects.
+
+The Identity parameter specifies the Active Directory user to get. You can identify a user by its distinguished name (DN), GUID, security identifier (SID), Security Account Manager (SAM) account name or name. You can also set the parameter to a user object variable, such as $<localUserObject> or pass a user object through the pipeline to the Identity parameter.
+
+```
+Get-ADUser -Filter 'Name -like "*SvcAccount"' | Format-Table Name,SamAccountName -A
+
+Get-ADUser -Identity ChewDavid -Properties *
+``` 
+### Get-ADGroup
+The Get-ADGroup cmdlet gets a group or performs a search to retrieve multiple groups from an Active Directory.
+
+The Identity parameter specifies the Active Directory group to get. You can identify a group by its distinguished name (DN), GUID, security identifier (SID), Security Accounts Manager (SAM) account name, or canonical name. You can also specify group object variable, such as $<localGroupObject>.
+```
+Get-ADGroup -Identity Administrators
+```
+
+https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps
