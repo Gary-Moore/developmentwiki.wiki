@@ -33,7 +33,7 @@ Get-CimInstance Win32_BIOS
 Get-CimInstance Win32_BIOS | select Name, Version
 ```
 
-## Get-Counter
+### Get-Counter
 The Get-Counter cmdlet gets live, real-time performance counter data directly from the performance monitoring instrumentation in the Windows family of operating systems. You can use it to get performance data from the local or remote computers at the sample interval that you specify.
 
 Without parameters, this cmdlet gets counter data for a set of system counters.
@@ -78,3 +78,28 @@ Get-EventLog -Newest 5 -LogName "Application"
 Get-EventLog -Newest 1000 -LogName system | where eventid -eq '1074' | format-table machinename, username, timegenerated -autosize
 ```
 https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Get-EventLog?view=powershell-5.1
+
+## Network
+### Get-NetIPAddress
+
+The Get-NetIPAddress cmdlet gets the IP address configuration, such as IPv4 addresses, IPv6 addresses and the IP interfaces with which addresses are associated. Without parameters, this cmdlet gets the entire IP address configuration for the computer.
+
+```
+Get-NetIPAddress | Format-Table
+```
+
+#### Get IPv6 address configuration
+```
+Get-NetIPAddress -AddressFamily IPv6
+```
+https://docs.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=win10-ps
+
+### Get-NetIPConfiguration
+The Get-NetIPConfiguration cmdlet gets network configuration, including usable interfaces, IP addresses, and DNS servers.
+
+If you do not specify any parameters, this cmdlet gets IP configuration properties for all non-virtual connected interfaces on a computer.
+```
+Get-NetIPConfiguration
+Get-NetIPConfiguration -All
+```
+https://docs.microsoft.com/en-us/powershell/module/nettcpip/get-netipconfiguration?view=win10-ps
