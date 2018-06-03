@@ -73,3 +73,23 @@ Get-ChildItem -path C:\Path -Recurse -Include *.png
 ```
 
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/providers/filesystem-provider/get-childitem-for-filesystem?view=powershell-6
+
+### Copy-Item
+
+The Copy-Item cmdlet copies an item from one location to another location in the same namespace. For instance, it can copy a file to a folder, but it cannot copy a file to a certificate drive.
+
+This cmdlet does not cut or delete the items being copied. The particular items that the cmdlet can copy depend on the Windows PowerShell provider that exposes the item. For instance, it can copy files and directories in a file system drive and registry keys and entries in the registry drive.
+
+This cmdlet can copy and rename items in the same command. To rename an item, enter the new name in the value of the Destination parameter. To rename an item and not copy it, use the Rename-Item cmdlet.
+
+```
+Copy-Item "C:\Logfiles" -Destination "C:\Drawings" -Recurse
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Copy-Item?view=powershell-5.1
+
+### Move-Item
+The Move-Item cmdlet moves an item, including its properties, contents, and child items, from one location to another location. The locations must be supported by the same provider. For example, it can move a file or subdirectory from one directory to another or move a registry subkey from one key to another. When you move an item, it is added to the new location and deleted from its original location.
+```
+Move-Item -Path C:\test.txt -Destination E:\Temp\tst.txt
+```
+https://docs.microsoft.com/en-gb/powershell/module/Microsoft.PowerShell.Management/Move-Item?view=powershell-5.1
