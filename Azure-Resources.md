@@ -30,3 +30,7 @@ New-AzureRmResourceGroupDeployment -ResourceGroupName "ContosoEngineering" -Temp
 ```
 
 https://docs.microsoft.com/en-us/powershell/module/azurerm.resources/new-azurermresourcegroupdeployment?view=azurermps-6.1.0
+
+### Test-AzureRmResourceGroupDeployment
+The Test-AzureRmResourceGroupDeployment cmdlet determines whether an Azure resource group deployment template and its parameter values are valid.
+https://docs.microsoft.com/en-us/powershell/module/azurerm.resources/test-azurermresourcegroupdeployment?view=azurermps-6.2.0
