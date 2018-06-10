@@ -35,6 +35,16 @@ Get-Command -Module Microsoft.PowerShell.Security, PSScheduledJob
 ```
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command?view=powershell-6
 
+### Show-Command
+The Show-Command cmdlet lets you create a Windows PowerShell command in a command window. You can use the features of the command window to run the command or have it return the command to you.
+
+Show-Command is a very useful teaching and learning tool. Show-Command works on all command types, including cmdlets, functions, workflows and CIM commands.
+
+Without parameters, Show-Command displays a command window that lists all available commands in all installed modules. To find the commands in a module, select the module from the Modules drop-down list. To select a command, click the command name.
+```
+Show-Command -Name "Invoke-Command"
+```
+
 ## Properties and Methods
 To specify the object, use the InputObject parameter or pipe an object to Get-Member. To get information about static members, the members of the class, not of the instance, use the Static parameter. To get only certain types of members, such as NoteProperties, use the MemberType parameter.
 ```
