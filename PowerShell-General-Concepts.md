@@ -166,3 +166,12 @@ If the RequiredVersion parameter is specified, Find-Module only returns the vers
 Find-Module -Name "ContosoServer"
 ```
 https://docs.microsoft.com/en-gb/powershell/module/powershellget/find-module?view=powershell-6
+
+### Save-Module
+The Save-Module cmdlet saves a module locally from the specified repository for inspection. The module is not installed.
+
+```
+Find-Module -Name "AzureAutomationDebug" -Repository "PSGallery" | Save-Module -Path "C:\MyLocalModules\"
+```
+
+https://docs.microsoft.com/en-gb/powershell/module/powershellget/save-module?view=powershell-6
