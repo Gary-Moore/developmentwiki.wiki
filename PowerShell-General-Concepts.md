@@ -135,3 +135,22 @@ Start-Transcript -Path "C:\transcripts\transcript0.txt" -NoClobber
 Stop-Transcript
 ```
 https://docs.microsoft.com/en-gb/powershell/module/microsoft.powershell.host/start-transcript?view=powershell-5.1
+
+## Modules
+
+### install-module
+
+The Install-Module cmdlet gets one or more modules that meet specified criteria from an online gallery, verifies that search results are valid modules, and copies module folders to the installation location.
+
+When no scope is defined, or when the value of the Scope parameter is AllUsers, the module is installed to %systemdrive%:\Program Files\WindowsPowerShell\Modules. When the value of Scope is CurrentUser, the module is installed to $home\Documents\WindowsPowerShell\Modules.
+
+You can filter your results based on minimum and exact versions of specified modules.
+```
+Install-Module -Name "MyDscModule"
+```
+#### Find a module and install it
+```
+Find-Module -Name "MyDSC*" | Install-Module
+```
+
+https://docs.microsoft.com/en-gb/powershell/module/PowershellGet/Install-Module?view=powershell-6
