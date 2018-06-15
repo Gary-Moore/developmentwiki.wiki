@@ -154,3 +154,15 @@ Find-Module -Name "MyDSC*" | Install-Module
 ```
 
 https://docs.microsoft.com/en-gb/powershell/module/PowershellGet/Install-Module?view=powershell-6
+
+### Find-Module
+The Find-Module cmdlet finds modules from the online gallery that match the specified criteria. Find-Module returns a PSGetItemInfo object for each module it finds, which you can be pipe to Install-Module to install.
+
+If the RequiredVersion parameter is not specified, Find-Module returns the latest version of the module that is equal to or greater than the minimum version specified, or the newest version of the module if no minimum version is specified.
+
+If the RequiredVersion parameter is specified, Find-Module only returns the version of the module that exactly matches the specified version. Find-Module searches through all available modules, because name conflicts between sources can occur.
+
+```
+Find-Module -Name "ContosoServer"
+```
+https://docs.microsoft.com/en-gb/powershell/module/powershellget/find-module?view=powershell-6
