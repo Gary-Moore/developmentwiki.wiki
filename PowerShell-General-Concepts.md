@@ -65,7 +65,19 @@ Get-Process | Select-Object -Property ProcessName, Id, WS
 ```
 Get-Vegetable | select c*
 ```
-
+#### Select first object and all of its properties
+```
+ Get-Vegetable | select -first 1 -Property *
+```
+#### Select objects with unique property 
+```
+Get-Vegetable | select name -Unique
+```
+#### Select and expand a property
+```
+Get-Vegetable | select -ExpandProperty name
+```
+ 
 ### Get-Member
 
 To specify the object, use the InputObject parameter or pipe an object to Get-Member. To get information about static members, the members of the class, not of the instance, use the Static parameter. To get only certain types of members, such as NoteProperties, use the MemberType parameter.
