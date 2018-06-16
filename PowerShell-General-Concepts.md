@@ -46,6 +46,28 @@ Show-Command -Name "Invoke-Command"
 ```
 
 ## Properties and Methods
+
+
+## Objects
+
+### Select-Object
+The Select-Object cmdlet selects specified properties of an object or set of objects. It can also select unique objects, a specified number of objects, or objects in a specified position in an array.
+
+To select objects from a collection, use the First, Last, Unique, Skip, and Index parameters. To select object properties, use the Property parameter. When you select properties, Select-Object returns new objects that have only the specified properties.
+
+Beginning in Windows PowerShell 3.0, Select-Object includes an optimization feature that prevents commands from creating and processing objects that are not used. When you include a Select-Object command with the First or Index parameter in a command pipeline, Windows PowerShell stops the command that generates the objects as soon as the selected number of objects is generated, even when the command that generates the objects appears before the Select-Object command in the pipeline. To turn off this optimizing behavior, use the Wait parameter.
+
+```
+Get-Process | Select-Object -Property ProcessName, Id, WS
+```
+#### Select properties using a wildcard
+
+```
+Get-Vegetable | select c*
+```
+
+### Get-Member
+
 To specify the object, use the InputObject parameter or pipe an object to Get-Member. To get information about static members, the members of the class, not of the instance, use the Static parameter. To get only certain types of members, such as NoteProperties, use the MemberType parameter.
 ```
 Get-Service | Get-Member
