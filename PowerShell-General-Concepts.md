@@ -45,9 +45,6 @@ Without parameters, Show-Command displays a command window that lists all availa
 Show-Command -Name "Invoke-Command"
 ```
 
-## Properties and Methods
-
-
 ## Objects
 
 ### Select-Object
