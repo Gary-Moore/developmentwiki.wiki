@@ -74,7 +74,14 @@ Get-Vegetable | select name -Unique
 ```
 Get-Vegetable | select -ExpandProperty name
 ```
- 
+### Sort-Object
+The Sort-Object cmdlet sorts objects in ascending or descending order based on the values of properties of the object.
+
+You can specify a single property or multiple properties, for a multi-key sort, and you can select a case-sensitive or case-insensitive sort. You can also direct Sort-Object to display only the objects with a unique value for a particular property.
+
+```
+Get-Vegetable | sort count -Descending | select count,Name
+``` 
 ### Get-Member
 
 To specify the object, use the InputObject parameter or pipe an object to Get-Member. To get information about static members, the members of the class, not of the instance, use the Static parameter. To get only certain types of members, such as NoteProperties, use the MemberType parameter.
