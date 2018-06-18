@@ -82,6 +82,10 @@ You can specify a single property or multiple properties, for a multi-key sort, 
 ```
 Get-Vegetable | sort count -Descending | select count,Name
 ``` 
+#### Sort unique values
+```
+Get-Vegetable | sort {$_.color.tostring()} -unique
+```
 ### Get-Member
 
 To specify the object, use the InputObject parameter or pipe an object to Get-Member. To get information about static members, the members of the class, not of the instance, use the Static parameter. To get only certain types of members, such as NoteProperties, use the MemberType parameter.
