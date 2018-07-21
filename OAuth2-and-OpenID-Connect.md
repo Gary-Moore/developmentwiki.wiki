@@ -35,7 +35,7 @@ The request must include the scope openid in the scope parameter.
 The response_type parameter must include id_token.
 The request must include the nonce parameter.
 
-### Authorisation
+### Authorisation Endpoint
 
 The authorize endpoint can be used to request tokens or authorization codes via the browser. This process typically involves authentication of the end-user and optionally consent.
 
@@ -43,4 +43,10 @@ The authorization code flow begins with the client directing the user to the /au
 
 ```
 https://login.microsoftonline.com/4cd01858-454d-4445-b56a-09b9b3af4793/oauth2/authorize
+```
+
+### Token Endpoint
+
+```
+https://login.microsoftonline.com/4cd01858-454d-4445-b56a-09b9b3af4793/oauth2/token
 ```
