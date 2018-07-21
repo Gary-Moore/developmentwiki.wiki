@@ -75,3 +75,30 @@ This flow obtains all tokens from the authorization endpoint.
 The hybrid flow is a combination of aspects from the previous two. This flow allows the client to make immediate use of an identity token and retrieve an authorization code via one round trip to the authentication server. This can be used for long lived access (again, through the use of refresh tokens). Clients using this flow must be able to maintain a secret.
 
 This flow can obtain an authorization code and tokens from the authorization endpoint, and can also request tokens from the token endpoint.
+
+## Setting Up OpenID Connect with Azure AD
+
+### Asp.net Core
+
+Add the **Microsoft.AspNetCore.Authentication.AzureAD.UI** nuget package to the solution.
+
+In the startup class add the following to the *ConfigureServices* method:
+
+```csharp
+services.AddAuthentication(AzureADDefaults.AuthenticationScheme)
+                .AddAzureAD(options => Configuration.Bind("AzureAd", options));
+
+services.AddMvc(options =>
+{
+     var policy = new AuthorizationPolicyBuilder()
+                    .RequireAuthenticatedUser()
+                    .Build();
+     options.Filters.Add(new AuthorizeFilter(policy));
+ })
+```
+
+This sets up the authentication options and applies authorization.
+
+https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x?view=aspnetcore-2.1
+
+https://azure.microsoft.com/en-gb/resources/samples/active-directory-dotnet-webapp-openidconnect-aspnetcore/
