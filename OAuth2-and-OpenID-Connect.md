@@ -18,3 +18,11 @@ An identity provider offers user authentication as a service. Relying party appl
 An identity provider is “a trusted provider that lets you use single sign-on (SSO) to access other websites.” SSO enhances usability by reducing password fatigue. It also provides better security by decreasing the potential attack surface.
 
 Within OpenID Connect, an identity provider is a special type of OAuth 2.0 authorization server. Specifically, a system entity called an OpenID Provider issues JSON-formatted identity tokens to OIDC relying parties via a RESTful HTTP API.
+
+### OpenID Connect metadata document
+
+OpenID Connect describes a metadata document that contains most of the information required for an app to perform sign-in. This includes information such as the URLs to use and the location of the service's public signing keys. The OpenID Connect metadata document can be found at:
+
+```
+https://login.microsoftonline.com/{tenant}/.well-known/openid-configuration
+```
