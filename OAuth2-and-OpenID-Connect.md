@@ -97,6 +97,12 @@ services.AddMvc(options =>
  })
 ```
 
+And set the following in the configure Method:
+
+```csharp
+app.UseAuthentication();
+```
+
 This sets up the authentication options and applies authorization.
 
 https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x?view=aspnetcore-2.1
