@@ -105,6 +105,26 @@ app.UseAuthentication();
 
 This sets up the authentication options and applies authorization.
 
+#### Configuration and App registration
+
+Create an app registration in Azure AD and then Set the following in the app settings:
+
+```json
+"AzureAD": {
+    "Instance": "https://login.microsoftonline.com/",
+    "Domain": "{tenant domain}",
+    "TenantId": "{tenant Id}",
+    "ClientId": "{application id}",
+    "CallbackPath": "/signin-oidc"
+  },
+```
+
+Ensure the reply url (sign on url) is in the following format:
+
+```
+http://myapp.com/signin-oidc
+```
+
 https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x?view=aspnetcore-2.1
 
 https://azure.microsoft.com/en-gb/resources/samples/active-directory-dotnet-webapp-openidconnect-aspnetcore/
