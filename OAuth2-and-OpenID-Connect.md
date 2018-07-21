@@ -26,3 +26,11 @@ OpenID Connect describes a metadata document that contains most of the informati
 ```
 https://login.microsoftonline.com/{tenant}/.well-known/openid-configuration
 ```
+
+### Send the sign-in request
+
+When your web application needs to authenticate the user, it must direct the user to the /authorize endpoint. This request is similar to the first leg of the OAuth 2.0 Authorization Code Flow, with a few important distinctions:
+
+The request must include the scope openid in the scope parameter.
+The response_type parameter must include id_token.
+The request must include the nonce parameter.
