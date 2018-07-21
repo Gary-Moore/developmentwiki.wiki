@@ -42,11 +42,17 @@ The authorize endpoint can be used to request tokens or authorization codes via 
 The authorization code flow begins with the client directing the user to the /authorize endpoint. In this request, the client indicates the permissions it needs to acquire from the user. You can get the OAuth 2.0 authorization endpoint for your tenant by selecting App registrations > Endpoints in the Azure portal.
 
 ```
-https://login.microsoftonline.com/4cd01858-454d-4445-b56a-09b9b3af4793/oauth2/authorize
+https://login.microsoftonline.com/{tenant}/oauth2/authorize
 ```
 
 ### Token Endpoint
 
+Now that you've acquired an authorization code and have been granted permission by the user, you can redeem the code for an access token to the desired resource, by sending a POST request to the /token endpoint:
+
 ```
-https://login.microsoftonline.com/4cd01858-454d-4445-b56a-09b9b3af4793/oauth2/token
+https://login.microsoftonline.com/{tenant}/oauth2/token
 ```
+
+Azure AD returns an access token upon a successful response. To minimize network calls from the client application and their associated latency, the client application should cache access tokens for the token lifetime that is specified in the OAuth 2.0 response. To determine the token lifetime, use either the expires_in or expires_on parameter values.
+
+If a web API resource returns an invalid_token error code, this might indicate that the resource has determined that the token is expired. If the client and resource clock times are different (known as a "time skew"), the resource might consider the token to be expired before the token is cleared from the client cache. If this occurs, clear the token from the cache, even if it is still within its calculated lifetime.
