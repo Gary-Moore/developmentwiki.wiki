@@ -130,3 +130,15 @@ https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x?view
 https://azure.microsoft.com/en-gb/resources/samples/active-directory-dotnet-webapp-openidconnect-aspnetcore/
 
 https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-developers-guide
+
+### ASP.Net MVC
+
+Setup the app to use OWIN and install the following nuget packages:
+
+```
+Install-Package Microsoft.Owin.Security.OpenIdConnect
+Install-Package Microsoft.Owin.Security.Cookies
+Install-Package Microsoft.Owin.Host.SystemWeb
+```
+
+https://docs.microsoft.com/en-gb/azure/active-directory/develop/GuidedSetups/active-directory-aspnetwebapp-v1
