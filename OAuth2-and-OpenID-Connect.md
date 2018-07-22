@@ -128,3 +128,5 @@ http://myapp.com/signin-oidc
 https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x?view=aspnetcore-2.1
 
 https://azure.microsoft.com/en-gb/resources/samples/active-directory-dotnet-webapp-openidconnect-aspnetcore/
+
+https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-developers-guide
