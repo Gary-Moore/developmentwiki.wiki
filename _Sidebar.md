@@ -9,7 +9,8 @@
 [File System and Registry](https://github.com/Gary-Moore/developmentwiki/wiki/PowerShell:-File-System-and-Registry)
 ## Azure
 [Resources](https://github.com/Gary-Moore/developmentwiki/wiki/Azure-Resources)
-[Custom Script Extension](https://github.com/Gary-Moore/developmentwiki/wiki/Azure-Resources)
+
+[Custom Script Extension](https://github.com/Gary-Moore/developmentwiki/wiki/Custom-Script-Extension)
 
 ## Security
 [HTTPS](https://github.com/Gary-Moore/developmentwiki/wiki/HTTPS)
