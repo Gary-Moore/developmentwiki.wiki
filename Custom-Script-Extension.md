@@ -25,3 +25,12 @@ Set-Content `
   -Path "C:\\inetpub\\wwwroot\\Default.htm" `
   -Value "<html><body><h2>Welcome to Azure! My name is $($env:computername).</h2></body></html>"
 ```
+
+### Open Firewall Port
+
+```
+az vm open-port \
+  --name myVM \
+  --resource-group ff5a02e5-7220-47f5-be00-27311b264c60 \
+  --port 80
+```
