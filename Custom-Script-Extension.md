@@ -44,3 +44,20 @@ az vm show \
   --query [publicIps] \
   --output tsv
 ```
+
+### Scale up VM
+```
+az vm resize \
+  --resource-group [sandbox resource group name] \
+  --name myVM \
+  --size Standard_DS3_v2
+```
+
+#### Verify
+```
+az vm show \
+  --resource-group [sandbox resource group name] \
+  --name myVM \
+  --query "hardwareProfile" \
+  --output tsv
+```
