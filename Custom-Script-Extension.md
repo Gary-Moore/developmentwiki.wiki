@@ -26,11 +26,21 @@ Set-Content `
   -Value "<html><body><h2>Welcome to Azure! My name is $($env:computername).</h2></body></html>"
 ```
 
-### Open Firewall Port
+#### Open Firewall Port
 
 ```
 az vm open-port \
   --name myVM \
   --resource-group ff5a02e5-7220-47f5-be00-27311b264c60 \
   --port 80
+```
+
+#### Verify
+```
+az vm show \
+  --name myVM \
+  --resource-group [sandbox resource group name] \
+  --show-details \
+  --query [publicIps] \
+  --output tsv
 ```
