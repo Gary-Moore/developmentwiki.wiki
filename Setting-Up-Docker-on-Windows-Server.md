@@ -24,8 +24,9 @@ Install-Package -Name docker -ProviderName DockerMsftProvider
 
 Next you need to install the windows images, these can be found on dockerhub:
 
-(Docker Hub windows server core)[https://hub.docker.com/_/microsoft-windows-servercore]
+[Docker Hub windows server core](https://hub.docker.com/_/microsoft-windows-servercore)
 
 ```
 docker pull mcr.microsoft.com/windows/servercore
+docker image pull mcr.microsoft.com/windows/nanoserver:1809  
 ```
