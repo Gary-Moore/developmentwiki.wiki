@@ -20,5 +20,12 @@ Install-Package -Name docker -ProviderName DockerMsftProvider
 
 [Further setup help](https://blog.sixeyed.com/getting-started-with-docker-on-windows-server-2019/)
 
-### Images
+### Windows base Images
 
+Next you need to install the windows images, these can be found on dockerhub:
+
+(Docker Hub windows server core)[https://hub.docker.com/_/microsoft-windows-servercore]
+
+```
+docker pull mcr.microsoft.com/windows/servercore
+```
