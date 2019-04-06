@@ -28,6 +28,6 @@ Next you need to install the windows images, these can be found on dockerhub:
 
 
 ```
-docker pull mcr.microsoft.com/windows/servercore
-docker image pull mcr.microsoft.com/windows/nanoserver:1809  
+docker pull mcr.microsoft.com/windows/servercore:1809
+docker pull mcr.microsoft.com/windows/nanoserver:1809  
 ```
