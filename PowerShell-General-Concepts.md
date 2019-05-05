@@ -197,6 +197,24 @@ Find-Module -Name "MyDSC*" | Install-Module
 
 https://docs.microsoft.com/en-gb/powershell/module/PowershellGet/Install-Module?view=powershell-6
 
+### Update-Module
+
+The Update-Module cmdlet installs a newer version of a PowerShell module that was installed from the online gallery by running Install-Module on the local computer.
+
+By default, the newest version of the specified module available in online gallery is installed, unless you specify a required version. You can update an existing, installed module by specifying the name of the module; Update-Module searches $env:PSModulePath for the module that you want to update.
+
+Running Update-Module without the Name parameter updates all modules that can be updated on the local computer.
+
+#### Update all modules
+```
+Update-Module
+```
+#### Update modules by name
+```
+Update-Module -Name "MyDscModule"
+```
+https://docs.microsoft.com/en-gb/powershell/module/powershellget/update-module?view=powershell-6
+
 ### Find-Module
 The Find-Module cmdlet finds modules from the online gallery that match the specified criteria. Find-Module returns a PSGetItemInfo object for each module it finds, which you can be pipe to Install-Module to install.
 
