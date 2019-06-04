@@ -28,4 +28,20 @@ Many modern apps have a single-page app front end that primarily is written in J
 
 In this flow, the app receives tokens directly from the Microsoft identity platform authorize endpoint, without any server-to-server exchanges. All authentication logic and session handling takes place entirely in the JavaScript client, without extra page redirects.
 
+Web apps
+For web apps (.NET, PHP, Java, Ruby, Python, Node) that the user accesses through a browser, you can use OpenID Connect for user sign-in. In OpenID Connect, the web app receives an ID token. An ID token is a security token that verifies the user's identity and provides information about the user in the form of claims:
+
+```
+// Partial raw ID token
+eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6ImtyaU1QZG1Cd...
+
+// Partial content of a decoded ID token
+{
+    "name": "John Smith",
+    "email": "john.smith@gmail.com",
+    "oid": "d9674823-dffc-4e3f-a6eb-62fe4bd48a58"
+    ...
+}
+```
+
 [Microsoft Identity Platform](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types)
