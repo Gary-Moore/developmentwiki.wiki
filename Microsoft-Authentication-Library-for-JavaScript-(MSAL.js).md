@@ -4,3 +4,13 @@ The MSAL library for JavaScript enables client-side JavaScript web applications,
 
 [msal.js github](https://github.com/AzureAD/microsoft-authentication-library-for-js)
 [getting started](https://docs.microsoft.com/en-gb/azure/active-directory/develop/tutorial-v2-javascript-spa)
+
+#### Install npm
+
+```
+npm install msal
+```
+#### Install angular msal package
+```
+npm install @azure/msal-angular --save
+```
