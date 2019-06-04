@@ -48,4 +48,15 @@ You can ensure the user's identity by validating the ID token with a public sign
 
 In addition to simple sign-in, a web server app might need to access another web service, such as a REST API. In this case, the web server app engages in a combined OpenID Connect and OAuth 2.0 flow, by using the OAuth 2.0 authorization code flow. 
 
+### Web APIs
+You can use the Microsoft identity platform endpoint to secure web services, such as your app's RESTful Web API. Instead of ID tokens and session cookies, a Web API uses an OAuth 2.0 access token to secure its data and to authenticate incoming requests. The caller of a Web API appends an access token in the authorization header of an HTTP request, like this:
+
+```
+GET /api/items HTTP/1.1
+Host: www.mywebapi.com
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6...
+Accept: application/json
+...
+```
+
 [Microsoft Identity Platform](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types)
