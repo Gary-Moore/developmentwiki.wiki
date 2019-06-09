@@ -29,6 +29,33 @@ npm install @azure/msal-angular --save
   export class AppModule { }
 ```
 
+### Config options for MSAL initialization
+Besides the required clientID, you can optionally pass the following config options to MSAL module during initialization. For example:
+
+```
+@NgModule({
+  imports: [ MsalModule.forRoot({
+                  clientID: "Your client ID",
+                  authority: "https://login.microsoftonline.com/contoso.onmicrosoft.com/",
+                  redirectUri: "http://localhost:4200/",
+                  validateAuthority : true,
+                  cacheLocation : "localStorage",
+                  postLogoutRedirectUri: "http://localhost:4200/",
+                  navigateToLoginRequestUrl : true,
+                  popUp: true,
+                  consentScopes: ["user.read", "api://a88bb933-319c-41b5-9f04-eff36d985612/access_as_user"],
+                  unprotectedResources: ["https://angularjs.org/"],
+                  protectedResourceMap : protectedResourceMap,
+                  logger :loggerCallback,
+                  correlationId: '1234',
+                  level: LogLevel.Verbose,
+                  piiLoggingEnabled: true,
+                })]
+           })
+
+  export class AppModule { }
+```
+
 ### Secure the routes in your application
 You can add authentication to secure specific routes in your application by just adding canActivate : [MsalGuard] to your route definition. It can be added at the parent or child routes.
 ```
