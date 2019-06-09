@@ -28,3 +28,14 @@ npm install @azure/msal-angular --save
 
   export class AppModule { }
 ```
+
+### Secure the routes in your application
+You can add authentication to secure specific routes in your application by just adding canActivate : [MsalGuard] to your route definition. It can be added at the parent or child routes.
+```
+ { path: 'product', component: ProductComponent, canActivate : [MsalGuard],
+    children: [
+      { path: 'detail/:id', component: ProductDetailComponent  }
+    ]
+   },
+  { path: 'myProfile' ,component: MsGraphComponent, canActivate : [MsalGuard] },
+```
