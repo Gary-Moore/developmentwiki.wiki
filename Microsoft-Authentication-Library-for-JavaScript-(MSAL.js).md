@@ -39,3 +39,14 @@ You can add authentication to secure specific routes in your application by just
    },
   { path: 'myProfile' ,component: MsGraphComponent, canActivate : [MsalGuard] },
 ```
+
+### Get tokens for Web API calls
+MSAL Angular allows you to add an Http interceptor (MsalInterceptor) in your app.module.ts as follows. MsalInterceptor will obtain tokens and add them to all your Http requests in API calls except the API endpoints listed as unprotectedResources.
+```
+providers: [ ProductService, {
+        provide: HTTP_INTERCEPTORS,
+        useClass: MsalInterceptor,
+        multi: true
+    }
+   ],
+```
