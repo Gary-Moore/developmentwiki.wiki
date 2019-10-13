@@ -4,6 +4,11 @@
 ```
 az group create -n <name> -l <location>
 ```
+## ARM Deployments
+#### Deploy resource group
+```
+az group deployment create --resource-group {resourceGroup} --template-uri {uri} --parameters {parameters file}
+```
 
 ## Azure Active Directory
 
