@@ -13,3 +13,7 @@ az group create -n <name> -l <location>
 ```
 az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/{subscription id}" --name="{sp name}"
 ```
+#### Get SP information
+```
+az ad sp show --id {appId} --query "{objectId:@.objectId}"
+```
