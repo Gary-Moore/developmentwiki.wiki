@@ -1,3 +1,32 @@
+## Dockerfile
+
+The Dockerfile file is used by the docker build command to create a container image. This file is a plaintext file named Dockerfile that does not have an extension.
+
+First, set the base image, then set the working directory and the try point of the docker container to run from.
+
+#### Dockerfile file for asp.net core app
+```
+FROM mcr.microsoft.com/dotnet/core/sdk:2.2 AS build-env
+WORKDIR /app
+
+# Copy csproj and restore as distinct layers
+COPY *.csproj ./
+RUN dotnet restore
+
+# Copy everything else and build
+COPY . ./
+RUN dotnet publish -c Release -o out
+
+# Build runtime image
+FROM mcr.microsoft.com/dotnet/core/aspnet:2.2
+WORKDIR /app
+COPY --from=build-env /app/out .
+ENTRYPOINT ["dotnet", "aspnetapp.dll"]
+```
+https://docs.docker.com/engine/examples/dotnetcore/
+
+https://docs.microsoft.com/en-us/dotnet/core/docker/build-container
+
 ## Swarm mode
 True native clustering of docker engines called a **swarm**. Docker engines in a swarm are running in **swarm mode**.
 
