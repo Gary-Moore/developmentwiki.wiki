@@ -12,6 +12,8 @@
 
 [File System and Registry](https://github.com/Gary-Moore/developmentwiki/wiki/PowerShell:-File-System-and-Registry)
 ## Azure
+[Azure CLI](https://github.com/Gary-Moore/developmentwiki/wiki/Azure-CLI)
+
 [Resources](https://github.com/Gary-Moore/developmentwiki/wiki/Azure-Resources)
 
 [Custom Script Extension](https://github.com/Gary-Moore/developmentwiki/wiki/Custom-Script-Extension)
