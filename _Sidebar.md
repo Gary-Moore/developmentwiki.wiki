@@ -19,7 +19,7 @@
 [Custom Script Extension](https://github.com/Gary-Moore/developmentwiki/wiki/Custom-Script-Extension)
 
 ## SQL
-
+[SQL Performance](https://github.com/Gary-Moore/developmentwiki/wiki/SQL-Performance)
 
 
 ## Security
