@@ -21,6 +21,7 @@
 ## SQL
 [SQL Performance](https://github.com/Gary-Moore/developmentwiki/wiki/SQL-Performance)
 
+[SQL Compression](https://github.com/Gary-Moore/developmentwiki/wiki/SQL-Compression)
 
 ## Security
 [HTTPS](https://github.com/Gary-Moore/developmentwiki/wiki/HTTPS)
