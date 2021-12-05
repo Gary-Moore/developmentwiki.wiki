@@ -18,6 +18,8 @@
 
 [Custom Script Extension](https://github.com/Gary-Moore/developmentwiki/wiki/Custom-Script-Extension)
 
+[Azure Monitoring](https://github.com/Gary-Moore/developmentwiki/wiki/Azure-Monitoring)
+
 ## SQL
 [SQL Performance](https://github.com/Gary-Moore/developmentwiki/wiki/SQL-Performance)
 
