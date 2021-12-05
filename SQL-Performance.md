@@ -9,6 +9,7 @@ SQL performance troubleshooting and tools.
 * Extended Events
 * Query Store
 * Live Query Statistics
+* Azure Query Performance Insight
 
 ## Execution plans
 
