@@ -20,3 +20,15 @@ Here's how to create a new alert rule:
 
 This simplified authoring process no longer requires you to know the monitoring source or signals that are supported before selecting an Azure resource. The list of available signals is automatically filtered based on the target resource that you select. Also based on that target, you're guided through defining the logic of the alert rule automatically.
 
+### Action Groups
+
+An action group is a collection of notification preferences defined by the owner of an Azure subscription. Azure Monitor, Service Health and Azure Advisor alerts use action groups to notify users that an alert has been triggered. Various alerts may use the same action group or different action groups depending on the user's requirements.
+
+This article shows you how to create and manage action groups in the Azure portal.
+
+Each action is made up of the following properties:
+
+* Type: The notification or action performed. Examples include sending a voice call, SMS, email; or triggering various types of automated actions. See types later in this article.
+* Name: A unique identifier within the action group.
+* Details: The corresponding details that vary by type.
+
