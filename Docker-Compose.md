@@ -18,6 +18,12 @@ ExecStart=/usr/bin/docker-compose up -d
 WantedBy=multi-user.target
 ```
 
+To create the file using nano:
+
+```
+sudo nano /etc/systemd/system/docker-compose.service
+```
+
 ### Enable and Start the Service:
 
 Enable the service to start on boot and start it for the current session:
