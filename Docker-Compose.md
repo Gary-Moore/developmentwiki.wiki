@@ -24,6 +24,13 @@ To create the file using nano:
 sudo nano /etc/systemd/system/docker-compose.service
 ```
 
+#### Set Permissions:
+Make sure the file has the correct permissions:
+
+```
+sudo chmod 644 /etc/systemd/system/docker-compose.service
+```
+
 ### Enable and Start the Service:
 
 Enable the service to start on boot and start it for the current session:
